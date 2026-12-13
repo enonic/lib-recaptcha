@@ -11,6 +11,14 @@ xp {
 
 dependencies {
     implementation libs.lib.http.client
+
+    testImplementation libs.junit.jupiter
+    testImplementation "com.enonic.xp:testing:${xpVersion}"
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
 }
 
 repositories {
