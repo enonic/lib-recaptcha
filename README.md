@@ -8,6 +8,7 @@ Support v2 and v3 of reCAPTCHA.
 
 | Lib version | XP version |
 | ----------- | ---------- |
+| 4.1.0       | 8.1.1      |
 | 4.0.0       | 8.0.0      |
 | 3.0.0       | 7.0.0      |
 | 2.0.0       | 7.0.0      |
