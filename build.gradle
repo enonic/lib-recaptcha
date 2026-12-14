@@ -1,12 +1,24 @@
 plugins {
     id 'java'
     id 'maven-publish'
-    id 'com.enonic.defaults' version '2.1.6'
+    id 'com.enonic.defaults' version '2.1.7'
     id 'com.enonic.xp.base'
+}
+
+xp {
+    scriptEngines = ['Nashorn', 'GraalJS']
 }
 
 dependencies {
     implementation libs.lib.http.client
+
+    testImplementation libs.junit.jupiter
+    testImplementation "com.enonic.xp:testing:${xpVersion}"
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
 }
 
 repositories {

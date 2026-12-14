@@ -7,7 +7,7 @@ Support v2 and v3 of reCAPTCHA.
 ## Compatibility
 
 | Lib version | XP version |
-|-------------|------------|
+| ----------- | ---------- |
 | 4.0.0       | 8.0.0      |
 | 3.0.0       | 7.0.0      |
 | 2.0.0       | 7.0.0      |
@@ -35,12 +35,12 @@ repositories {
 }
 ```
 
-### site.yaml
+### cms.yml
 
-The site.yaml for your app needs to be updated with a mixin reference that will add the reCAPTCHA configuration (secret key and site key).
+The `cms/cms.yml` for your app needs to be updated with a form fragment reference that will add the reCAPTCHA configuration (secret key and site key) to the site configuration.
 
 ```yaml
-kind: "Site"
+kind: "CMS"
 form:
   - type: "FormFragment"
     name: "recaptcha"
